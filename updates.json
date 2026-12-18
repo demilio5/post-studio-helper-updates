@@ -1,13 +1,13 @@
 {
-  "addons": {
-    "post-studio-helper@local": {
-      "updates": [
-        {
-          "update_link": "https://github.com/demilio5/post-studio-helper-updates/releases/download/v0.1.35/post-studio-helper-0.1.35.xpi",
-          "update_hash": "sha256:024b9409dfee81c44c940e9eb9526185c87591431d688dcbca8afa94a8609d12",
-          "version": "0.1.35"
-        }
-      ]
-    }
-  }
+    "addons":  {
+                   "post-studio-helper@local":  {
+                                                    "updates":  [
+                                                                    {
+                                                                        "update_hash":  "sha256:dfef17d84f4a3fc212a895ea6193d2c701c4583ec4d549166e303b328f4efda4",
+                                                                        "version":  "1.16.4",
+                                                                        "update_link":  "https://github.com/demilio5/post-studio-helper-updates/releases/download/v1.16.4/post-studio-helper-1.16.4.xpi"
+                                                                    }
+                                                                ]
+                                                }
+               }
 }
