@@ -3,9 +3,9 @@
                    "post-studio-helper@local":  {
                                                     "updates":  [
                                                                     {
-                                                                        "update_hash":  "sha256:5135a954831c03fb4fe8bb92486c4f57883216212c568732dcd5d5569861ca2b",
-                                                                        "version":  "1.18.6",
-                                                                        "update_link":  "https://github.com/demilio5/post-studio-helper-updates/releases/download/v1.18.6/post-studio-helper-1.18.6.xpi"
+                                                                        "update_hash":  "sha256:0bb16bbdd29960318825c1a939324bdf835452d4bfd09236c23bd31fb6138d24",
+                                                                        "version":  "1.18.7",
+                                                                        "update_link":  "https://github.com/demilio5/post-studio-helper-updates/releases/download/v1.18.7/post-studio-helper-1.18.7.xpi"
                                                                     }
                                                                 ]
                                                 }
